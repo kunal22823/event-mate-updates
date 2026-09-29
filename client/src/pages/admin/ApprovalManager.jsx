@@ -14,6 +14,7 @@ export default function ApprovalManager() {
   useEffect(() => {
     fetchApprovals()
   }, [])
+  
 
   const fetchApprovals = async () => {
     try {
